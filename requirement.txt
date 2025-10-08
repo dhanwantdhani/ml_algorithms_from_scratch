@@ -1,0 +1,13 @@
+# Core numerical and data packages
+numpy==1.26.4
+pandas==2.2.2
+
+# Plotting for visuals in notebook
+plotly==5.24.1
+matplotlib==3.9.2
+
+# Ensure a working Jupyter kernel for running the notebook
+ipykernel==6.29.5
+nbformat==5.10.4
+
+
